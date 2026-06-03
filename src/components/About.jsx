@@ -3,15 +3,13 @@ function About() {
     <section id="about">
 
       <h1 className="title">
-        DRIVER PROFILE
+        PROFILE
       </h1>
 
       <div className="card">
 
         <p>
-          B.Tech IT Student at SSN College of Engineering.
-          Passionate about AI, Machine Learning,
-          React Development and Data Analytics.
+          Machine Learning and Data Analytics enthusiast with hands-on experience in Python, deep learning, and web development. Passionate about building AI-driven solutions, analyzing data for meaningful insights, and continuously learning emerging technologies. Currently working on machine learning projects and exploring real-world applications of artificial intelligence.
         </p>
 
       </div>

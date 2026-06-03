@@ -18,6 +18,18 @@ function Certifications() {
           <p>2025</p>
         </div>
 
+        <div className="card">
+          <h2>Programming in Java</h2>
+          <p>2025</p>
+        </div>
+
+        <div className="card">
+          <h2>Fuzzy Sets, Logic and Systems & Applicationsns</h2>
+          <p>2026</p>
+        </div>
+
+
+
       </div>
 
     </section>

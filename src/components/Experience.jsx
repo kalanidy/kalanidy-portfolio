@@ -9,6 +9,18 @@ function Experience() {
       <div className="grid">
 
         <div className="card">
+          <h2>Data Analyst Intern</h2>
+
+          <h3 style={{color:"#00A3FF"}}>
+            Infotact Solutions
+          </h3>
+
+          <p>
+            Currently working as a Intern at Infotact Solutions while studying at ssn college of engineering.
+          </p>
+        </div>
+
+        <div className="card">
           <h2>Research Intern</h2>
 
           <h3 style={{color:"#00A3FF"}}>
@@ -41,6 +53,8 @@ function Experience() {
             and Illustrator.
           </p>
         </div>
+
+        
 
       </div>
 
