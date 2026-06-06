@@ -56,7 +56,7 @@ function Contact() {
           </h2>
 
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/kalanidy/"
             target="_blank"
             rel="noreferrer"
           >
@@ -75,7 +75,7 @@ function Contact() {
           </h2>
 
           <a
-            href="https://github.com"
+            href="https://github.com/kalanidy"
             target="_blank"
             rel="noreferrer"
           >
